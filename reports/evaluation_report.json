@@ -1,0 +1,50 @@
+{
+    "dataset": {
+        "rows": 240,
+        "normal_events": 160,
+        "suspicious_events": 80
+    },
+    "baseline": {
+        "accuracy": 0.45,
+        "precision": 0.3774,
+        "recall": 1.0,
+        "false_positive_rate": 0.825,
+        "true_negatives": 28,
+        "false_positives": 132,
+        "false_negatives": 0,
+        "true_positives": 80
+    },
+    "hardened": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "true_negatives": 160,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 80
+    },
+    "false_positive_reduction_percent": 100.0,
+    "explanations": {
+        "normal_example": {
+            "candidate_id": "C021",
+            "event_id": "E0001",
+            "event_type": "microphone_noise",
+            "duration_seconds": 1.43,
+            "event_count": 2,
+            "context": "background_noise",
+            "decision": "NORMAL",
+            "reason": "The event is classified as normal background microphone noise and is not treated as suspicious by the hardened rules."
+        },
+        "suspicious_example": {
+            "candidate_id": "C180",
+            "event_id": "E0002",
+            "event_type": "multiple_faces",
+            "duration_seconds": 12.14,
+            "event_count": 4,
+            "context": "persistent_second_person",
+            "decision": "SUSPICIOUS",
+            "reason": "Multiple faces were detected for 12.1 seconds, exceeding the persistence threshold."
+        }
+    }
+}

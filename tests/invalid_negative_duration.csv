@@ -1,0 +1,2 @@
+event_id,candidate_id,event_type,duration_seconds,event_count,context,ground_truth,environment
+E9999,C999,face_not_detected,-1.0,1,invalid,normal,home
